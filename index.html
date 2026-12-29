@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Suvajit Majhi — Machine Learning & AI Research</title>
+    <meta
+      name="description"
+      content="Explore Suvajit Majhi’s machine learning research, software projects and internships at APPSeCONNECT, Graphura and AIT."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="cosmos.css" />
+    <link rel="stylesheet" href="studio.css" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="assets/manrope.woff2"
+    />
+    <script defer src="portfolio.js"></script>
+  </head>
+  <body id="top" class="dark">
+    <div id="load"></div>
+    <a class="skip" href="#projects">Skip to projects</a>
+    <div id="meter"></div>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="#top">SM<span>.</span></a>
+        <nav>
+          <a href="#about">About</a><a href="#skills">Skills</a
+          ><a href="#experience">Experience</a><a href="#projects">Projects</a
+          ><a href="#research">Research</a
+          ><a href="#educationSection">Education</a
+          ><a href="#contact">Contact</a>
+        </nav>
+        <button id="theme" aria-label="Switch color theme">
+          <i data-i="moon"></i></button
+        ><a class="btn black" href="assets/Suvajit-Majhi.pdf" download
+          >Résumé <i data-i="download"></i></a
+        ><button id="menu" aria-label="Toggle navigation" aria-expanded="false">
+          <i data-i="menu"></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <canvas id="sky" aria-hidden="true"></canvas>
+      <div class="hero wrap">
+        <div>
+          <div class="status"><b></b>Open to opportunities</div>
+          <h1>Suvajit<br /><em>Majhi.</em></h1>
+          <h3
+            aria-label="Final-year B.Tech CSE student and aspiring AI/ML engineer"
+          >
+            <span id="type" aria-hidden="true">Aspiring AI/ML Engineer</span>
+          </h3>
+          <p>
+            I’m a final-year computer science student at IEM Kolkata. Across
+            three internships and three research papers, I’ve explored how AI
+            can help people interpret health risks, assess food quality and
+            automate business processes.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#projects"
+              >View Projects <i data-i="arrow-down"></i></a
+            ><a class="btn outline" href="assets/Suvajit-Majhi.pdf" download
+              >Download Resume <i data-i="download"></i
+            ></a>
+          </div>
+          <div class="social">
+            <a href="https://github.com/Suvajit-Majhi"
+              >GitHub <i data-i="arrow-up-right"></i></a
+            ><a href="https://linkedin.com/in/suvajit-majhi"
+              >LinkedIn <i data-i="arrow-up-right"></i></a
+            ><a href="mailto:2004majhi@gmail.com"
+              >Email <i data-i="mail"></i
+            ></a>
+          </div>
+        </div>
+        <div class="art">
+          <canvas id="cloud" aria-hidden="true"></canvas
+          ><button id="motion" aria-label="Pause animation">Ⅱ</button>
+        </div>
+      </div>
+      <section id="about" class="wrap">
+        <div class="stats">
+          <a href="#experience"><b>03</b>Internships</a
+          ><a href="#projects"><b>04</b>Featured projects</a
+          ><a href="#research"><b>03</b>Research papers</a>
+          <div><b>8.71</b>GPA · Semester 6</div>
+        </div>
+        <div class="split">
+          <div>
+            <h2>About me<span>.</span></h2>
+            <p>
+              I’m pursuing a B.Tech in Computer Science and Engineering at the
+              Institute of Engineering &amp; Management, Kolkata, specializing
+              in IoT, Cyber Security and Blockchain Technology.
+            </p>
+            <p>
+              My first internship took me to Thailand as a
+              <strong
+                >Global Intern at the Asian Institute of Technology
+                (AIT)</strong
+              >. There, I explored how AI and data analytics can help identify
+              patterns in network activity.
+            </p>
+            <p>
+              At <strong>Graphura India</strong>, I prepared datasets, tested
+              machine learning models and used explainable AI to interpret
+              predictions. As a Techno-Functional Intern at
+              <strong>APPSeCONNECT</strong>, I built and tested six automation
+              workflows connecting business applications.
+            </p>
+            <p>
+              I’ve co-authored three papers on gestational diabetes prediction,
+              fish quality and prawn freshness. I’m especially interested in how
+              models make decisions, from explaining predictions with SHAP and
+              LIME to studying image features that distinguish freshness grades.
+            </p>
+            <p>
+              Outside my studies, I’ve played district-level cricket. I’m
+              looking for my first full-time role in AI, data science or
+              software engineering.
+            </p>
+            <a class="link" href="assets/Suvajit-Majhi.pdf" target="_blank"
+              >View résumé <i data-i="arrow-up-right"></i
+            ></a>
+          </div>
+          <figure>
+            <button class="photo" aria-label="View full AIT photograph">
+              <div class="crop">
+                <img
+                  src="assets/ait.webp"
+                  alt="Suvajit at the Asian Institute of Technology in Thailand"
+                />
+              </div>
+            </button>
+            <figcaption>
+              Asian Institute of Technology · Thailand, June 2025
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="skills" class="wrap">
+        <h2>Technical skills<span>.</span></h2>
+        <div class="grid" id="skillset"></div>
+      </section>
+      <section class="wrap" id="experience">
+        <h2>Internship experience<span>.</span></h2>
+        <div id="jobs"></div>
+      </section>
+      <section class="wrap" id="projects">
+        <h2>Selected projects<span>.</span></h2>
+        <input
+          id="search"
+          type="search"
+          placeholder="Search projects or technologies…"
+          aria-label="Search projects or technologies"
+        />
+        <div id="filters"></div>
+        <div role="status" id="results"></div>
+        <div class="grid" id="cards"></div>
+      </section>
+      <section class="wrap" id="research">
+        <h2>Publications<span>.</span></h2>
+        <div id="papers"></div>
+      </section>
+      <section id="educationSection" class="wrap">
+        <h2>Education<span>.</span></h2>
+        <div id="education"></div>
+        <div class="grid">
+          <div class="box">
+            <h3>Certifications</h3>
+            <div id="certs"></div>
+          </div>
+          <div class="box">
+            <h3>Achievements</h3>
+            <div id="awards"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <h2>Let’s work together.</h2>
+        <p>
+          Open to roles in machine learning, data science and software
+          engineering.
+        </p>
+        <div class="actions">
+          <a href="mailto:2004majhi@gmail.com"
+            >2004majhi@gmail.com <i data-i="arrow-up-right"></i></a
+          ><button aria-label="Copy email address" id="copy">
+            <i data-i="copy"></i>
+          </button>
+        </div>
+        <div id="socials"></div>
+        <form id="message">
+          <label
+            >Name<input
+              name="name"
+              required
+              maxlength="80"
+              autocomplete="name" /></label
+          ><label
+            >Email<input
+              name="email"
+              type="email"
+              maxlength="150"
+              autocomplete="email"
+              required /></label
+          ><label
+            >Message<textarea
+              name="message"
+              maxlength="1200"
+              rows="5"
+              required
+            ></textarea>
+          </label>
+          <div class="actions">
+            <button class="btn">Open email app ↗</button
+            ><button type="button" id="draft">Copy message</button>
+          </div>
+          <div role="status" id="notice">
+            Review and send your message in your email app.
+          </div>
+        </form>
+        <div class="bar">
+          Kolkata, India
+          <a href="#top">Back to top <i data-i="arrow-up"></i></a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-label="Portfolio details">
+      <form method="dialog">
+        <button aria-label="Close"><i data-i="x"></i></button>
+      </form>
+      <div id="detail"></div>
+    </dialog>
+  </body>
+</html>
